@@ -1,6 +1,6 @@
 # Clip Studio
 
-**Turn long 10 Minute School class recordings into short vertical clips** for Reels, Shorts and TikTok. Pick a class,
+**Turn long class recordings into short vertical clips** for Reels, Shorts and TikTok. Pick a class,
 choose how many clips and how long, and Clip Studio finds the best moments, frames them, adds Bangla captions and exports
 MP4s, sorted into folders by **program** and **subject**. Everything runs on your own computer.
 
@@ -72,7 +72,7 @@ are kept.
 
 ## Using Clip Studio
 
-1. **Make clips** → paste your **10MS bearer token** (from the teacher dashboard) and click **Sign in**, then load the
+1. **Make clips** → paste your **token** and click **Sign in**, then load the
    classes for some dates and pick one. You can also paste a video link or upload a file.
 2. Choose the number of clips, their length, the platform (Reels / Shorts / TikTok / YouTube), how the class fits the frame
    and the captions → **Start processing**. You can go to other pages or start another class meanwhile; processing keeps
@@ -99,8 +99,7 @@ The first clip downloads the speech-recognition model (a few hundred MB), so kee
 | All clips, settings, speech models | `~/Library/Application Support/Clip Studio` | `%LOCALAPPDATA%\Clip Studio` |
 | Log file (send it when reporting a problem) | `…/Clip Studio/clip-studio.log` | `…\Clip Studio\clip-studio.log` |
 
-The 10MS token and the Claude key are kept in the computer's password store (macOS Keychain / Windows Credential
-Manager), never in files.
+The sign-in token and the Claude key stay on this computer, in a private file that only your user account can read.
 
 ---
 
