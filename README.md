@@ -88,7 +88,7 @@ The first clip downloads the speech-recognition model (a few hundred MB), so kee
 | | What it does | How |
 | --- | --- | --- |
 | **Claude editing** | Claude chooses the moments and writes titles and headlines, following your own instructions | **Settings** → paste your Claude API key, write your instructions, switch it on |
-| **Ollama** (free, local) | Smarter moment picking and titles without any API key | Install [Ollama](https://ollama.com), then in Terminal: `ollama pull llama3.2:3b` |
+| **Ollama** (free, local) | Smarter moment picking and titles without any API key | Install [Ollama](https://ollama.com), then in Terminal: `ollama pull gemma3:4b` |
 | **Background music** | Music under every clip | **Make clips → More options → Background music** |
 
 ### Where things are kept
