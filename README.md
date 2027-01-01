@@ -110,3 +110,5 @@ Clip Studio asks for an access password the first time it opens on a computer. A
 This page has the installers only. Clip Studio is built on [NeonClipping](https://github.com/iamajmeena/neonclipping) (AGPL-3.0); the source
 is available on request from the team that shared the app.
 
+
+Download counts for each file: [DOWNLOADS.md](DOWNLOADS.md) (updated every 6 hours).
